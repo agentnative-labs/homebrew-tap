@@ -1,6 +1,6 @@
 cask "agent-board" do
-  version "1.2.0"
-  sha256 "36d1ef2c90a36df67e93236791464efa0209706d560487410a6f5caccfafc5ca"
+  version "1.2.1"
+  sha256 "6901748e0d048929b8b1ab1c35e447b0d4058915819f0b42aab406800ba4cdd2"
 
   url "https://github.com/agentnative-labs/agent-board/releases/download/v#{version}/AgentBoard-#{version}.zip"
   name "AgentBoard"
